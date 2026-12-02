@@ -1,0 +1,51 @@
+address,city,zipcode,building_value_usd,nearest_brewery,distance_to_brewery_m
+1522 Grove Street,Boulder,80302,246100,Mountain Sun Pub & Brewery,423
+875 Waite Drive,Boulder,80303,236000,Avery Brewing Company,1973
+3252 4th Street,Boulder,80304,232900,RedFish New Orleans Brewhouse,1983
+2233 Mariposa Avenue,Boulder,80302,686000,Mountain Sun Pub & Brewery,2467
+1050 Orange Place,Boulder,80304,285400,RedFish New Orleans Brewhouse,2830
+1547 Easy Rider Lane,Boulder,80304,523500,Boulder Beer Company,4510
+2895 Colby Drive,Boulder,80305,172800,Twisted Pine Brewing Company,4529
+2120 Stony Hill Road,Boulder,80305,613500,Mountain Sun Pub & Brewery,5253
+3106 Kittrell Court,Boulder,80305,370700,Twisted Pine Brewing Company,5656
+5212 Pinehurst Drive,Boulder,80301,445300,Avery Brewing Company,6587
+3026 Shoshone Trail,Lafayette,80026,389000,Avery Brewing Company,7032
+171 Rendezvous Drive,Lafayette,80026,367600,Avery Brewing Company,7837
+2323 Lavender Hill Lane,Lafayette,80026,428300,Avery Brewing Company,8291
+1243 Ilium Drive,Lafayette,80026,202600,Avery Brewing Company,9664
+766 Cleveland Circle,Lafayette,80026,164700,Avery Brewing Company,10479
+783 Old Wagon Trail Circle,Lafayette,80026,464000,Avery Brewing Company,10702
+419 Saint Ida Circle,Lafayette,80026,433400,Avery Brewing Company,10752
+368 Cherrywood Drive,Lafayette,80026,372100,Avery Brewing Company,11465
+2848 Blue Jay Way,Lafayette,80026,385200,Avery Brewing Company,11851
+935 Cedwick Street,Lafayette,80026,259600,Avery Brewing Company,12035
+428 Bowen Street,Longmont,80501,528700,Pumphouse Brewery & Restaurant,838
+1011 Venice Street,Longmont,80501,353700,Pumphouse Brewery & Restaurant,1148
+651 Hilltop Street,Longmont,80501,173600,Pumphouse Brewery & Restaurant,1519
+1328 Keystone Court,Longmont,80501,203900,Pumphouse Brewery & Restaurant,1546
+548 16th Avenue,Longmont,80501,400200,Pumphouse Brewery & Restaurant,2655
+1400 9th Avenue,Longmont,80501,288200,Pumphouse Brewery & Restaurant,3066
+1119 Purdue Drive,Longmont,80503,436000,Left Hand Brewing Company,3136
+1435 Morningside Drive,Longmont,80501,293100,Pumphouse Brewery & Restaurant,3414
+1812 Fountain Court,Longmont,80503,305800,Left Hand Brewing Company,3762
+4644 Portofino Drive,Longmont,80503,407600,Left Hand Brewing Company,4577
+934 Larkspur Lane,Louisville,80027,251100,Avery Brewing Company,6707
+141 Cherrywood Lane,Louisville,80027,363700,Avery Brewing Company,7032
+433 Spruce Lane,Louisville,80027,544700,Avery Brewing Company,7550
+177 Griffith Street,Louisville,80027,175300,Avery Brewing Company,7667
+133 Tyler Avenue,Louisville,80027,319900,Avery Brewing Company,7786
+741 Garfield Avenue,Louisville,80027,182500,Avery Brewing Company,8138
+1234 Jefferson Avenue,Louisville,80027,104700,Avery Brewing Company,8174
+1356 Golden Eagle Way,Louisville,80027,549400,Avery Brewing Company,8439
+831 Spyglass Circle,Louisville,80027,338100,Avery Brewing Company,8894
+280 Jefferson Avenue,Louisville,80027,422700,Avery Brewing Company,8975
+102 Cayauga Way,Superior,80027,372900,Avery Brewing Company,7833
+705 Heartstrong Street,Superior,80027,593200,Avery Brewing Company,9862
+1300 Gibson Court,Superior,80027,264200,Avery Brewing Company,9958
+1457 Riverbend Street,Superior,80027,297500,Avery Brewing Company,10313
+1167 Rand Way,Superior,80027,303200,Avery Brewing Company,10326
+2330 Clayton Circle,Superior,80027,379800,Avery Brewing Company,10720
+2965 Tierra Ridge Court,Superior,80027,694600,Avery Brewing Company,11233
+2918 Marble Lane,Superior,80027,439500,Avery Brewing Company,11254
+3039 Canna Place,Superior,80027,306700,Avery Brewing Company,11741
+3455 Castle Peak Avenue,Superior,80027,372800,Avery Brewing Company,11840
